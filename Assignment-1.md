@@ -2,15 +2,22 @@ As for all assignments, we provide you the [build.xml](https://github.com/Hodyah
 
 ## Java for C programmers
 
-In this assignment you will write a few simple java programs in a procedural (**not** Object Oriented) style.
-The purpose of this assignment is to refresh your memory on the *Intro to CS* course material, and get you up to speed with the basic java syntax.
+In this assignment, you will write a few simple Java programs in a procedural (**not** Object Oriented) style.
+This assignment aims to refresh your memory on the *Intro to CS* course material, and get you up to speed with the basic java syntax.
 For each task, you can assume that the argument is correct.
+
+As we learned, the Java code is written as a class in a file with the same name as this class. In this assignment, every
+class needs to have a main method, where you write your code.
+The algorithm efficiency will not be checked in this assignment.
+Note that the variables received in the run command end up in the args array in the
+main. Your main(String[] args) method will read the input from the args array as a
+string (you can convert it if you need to). 
 
 ### Task 1: Factorial
 
-Write a program for calculating the factorial function. Your code should reside in a file named `Factorial.java`. The program will read a number `n` from the commandline, and will then calculate `n!` twice, once using a recursive definition, and once using an iterative procedure, and print out the result.
+Write a program for calculating the factorial function. Your code should reside in a file named `Factorial.java`. The program will read a number `n` from the command line, and will then calculate `n!` twice, once using a recursive definition, and once using an iterative procedure, and print out the result.
 
-For example, invocation of your program should look like this:
+For example, the invocation of your program should look like this:
 ```bash
 > java Factorial 5
 recursive: 120
