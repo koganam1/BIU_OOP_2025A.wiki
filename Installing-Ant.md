@@ -1,7 +1,7 @@
 # Installing Apache Ant
 
 Apache Ant is a software, thus it requires installation wherever you want to use it.
-We will install the 1.10.12 version.
+We will install the 1.10.14 version.
 
 ### Pre-requisite
 
@@ -14,7 +14,7 @@ For Mac users who use brew to install packages (highly recommended in general), 
 
 For Windows and Linux, proceed as follows:
 
-* Download [Apache-Ant-1.10.12 binaries](http://apache.spd.co.il/ant/binaries/apache-ant-1.10.12-bin.zip). 
+* Download [Apache-Ant-1.10.14 binaries](http://apache.spd.co.il/ant/binaries/apache-ant-1.10.14-bin.zip). 
  It is a zip file.
 
 * Unzip the zip file to a convenient location (e.g. `C:\Users\User`). 
