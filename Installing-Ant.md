@@ -14,7 +14,7 @@ For Mac users who use brew to install packages (highly recommended in general), 
 
 For Windows and Linux, proceed as follows:
 
-* Download [Apache-Ant-1.10.14 binaries](http://apache.spd.co.il/ant/binaries/apache-ant-1.10.14-bin.zip). 
+* Download [Apache-Ant-1.10.14 binaries](https://dlcdn.apache.org//ant/binaries/apache-ant-1.10.14-bin.zip). 
  It is a zip file.
 
 * Unzip the zip file to a convenient location (e.g. `C:\Users\User`). 
