@@ -139,7 +139,7 @@ The above approach is a suggestion, and you may choose a different one.
 
 The only requirement is that your code operates according to the logic described and shown in the execution example.
 
-You are provided a `[main.exe](https://github.com/koganam1/BIU_OOP_2025A/blob/main/ass7/main.exe)` file you can execute on Windows to see the solution at work.
+You are provided a [main.exe](https://github.com/koganam1/BIU_OOP_2025A/blob/main/ass7/main.exe) file you can execute on Windows to see the solution at work.
 
 ### Notes:
 - You may assume the number of mines is smaller than the total number of cells on the board.
