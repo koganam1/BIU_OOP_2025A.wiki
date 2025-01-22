@@ -187,6 +187,34 @@ def _reveal_recursive(self, x, y):
             if 0 <= x + dx < self.board.size and 0 <= y + dy < self.board.size:
                 self._reveal_recursive(x + dx, y + dy)
 ```
+# Run Example
+
+Run the main file and input the size and number of bombs:
+
+![image](https://github.com/user-attachments/assets/bb96d1e9-3c7f-41a9-8ad5-5503527d103c)
+
+You should get a Tkinter window:
+
+![image](https://github.com/user-attachments/assets/c83b70d6-e883-441c-b51b-436c58916fc4)
+
+Left click to reveal a cell (and recursively the cells around it):
+
+![image](https://github.com/user-attachments/assets/094ba5fb-0312-4054-9cc4-3d3bcf83c1bc)
+
+Right click flags a cell:
+
+![image](https://github.com/user-attachments/assets/3fad000f-0e5d-43b4-8173-21cab7b23d1e)
+
+
+When you reveal a bombed cell:
+
+![image](https://github.com/user-attachments/assets/112c38cb-bc3c-4a90-99ba-53eea2c733fc)
+
+When you reveal all the non bomb cells:
+
+![image](https://github.com/user-attachments/assets/3b2b5124-745c-4bdb-a478-2946f966586b)
+
+
 
 ## What to submit?
 All your code including the main.py file under a zipped file named ass7.zip
